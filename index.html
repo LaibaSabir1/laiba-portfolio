@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Laiba Sabir · AI & Machine Learning Portfolio</title>
+    <meta name="description" content="Laiba Sabir — Computer Science student specializing in AI Agents, Machine Learning, Python, Java, C++, and Assembly (COAL).">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/png" href="images.png">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div class="scroll-progress" id="scroll-progress"></div>
+    <canvas id="neural-canvas" aria-hidden="true"></canvas>
+
+    <!-- Floating Navbar -->
+    <header class="nav-wrap">
+        <nav class="navbar" aria-label="Main navigation">
+            <a href="#hero" class="brand">
+                <span class="brand__dot"></span>
+                <span class="brand__text">LS<span class="mono-accent">.ai</span></span>
+            </a>
+
+            <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+
+            <div class="nav-links" id="nav-links">
+                <a href="#about" class="nav-link active">About</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#focus" class="nav-link">Focus</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+
+            <div class="nav-actions">
+                <a href="https://www.linkedin.com/in/laiba-sabir-6b23a3306" target="_blank" rel="noopener" class="icon-btn" aria-label="LinkedIn" title="LinkedIn">
+                    <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+                </a>
+                <a href="https://github.com/LaibaSabir1" target="_blank" rel="noopener" class="icon-btn" aria-label="GitHub" title="GitHub">
+                    <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/></svg>
+                </a>
+                <button id="theme-toggle" class="icon-btn theme-toggle" aria-label="Switch theme" title="Switch light/dark mode">
+                    <svg class="icon-sun" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+                    <svg class="icon-moon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- HERO -->
+        <section id="hero" class="hero">
+            <div class="hero__left">
+                <div class="status-pill">
+                    <span class="pulse-dot"></span>
+                    <span>CS Student · AI, ML &amp; Low-Level Systems</span>
+                </div>
+
+                <h1 class="hero__title">
+                    Building intelligent<br>
+                    <span class="gradient-text">systems &amp; clean code.</span>
+                </h1>
+
+                <p class="hero__role">
+                    I'm <strong>Laiba Sabir</strong> — <span class="typed-wrap"><span id="typed-role">Computer Science Student</span><span class="caret"></span></span>
+                </p>
+
+                <p class="hero__desc">
+                    Passionate about AI agents, machine learning, and practical software.
+                    I build across high-level Python/Java and low-level Assembly (COAL).
+                </p>
+
+                <div class="hero__cta">
+                    <a href="#projects" class="btn btn--primary">Explore Projects ↓</a>
+                    <a href="https://www.linkedin.com/in/laiba-sabir-6b23a3306" target="_blank" rel="noopener" class="btn btn--outline">Connect on LinkedIn ↗</a>
+                </div>
+
+                <div class="hero__metrics">
+                    <div class="metric">
+                        <span class="metric__val" data-count="5">5</span>
+                        <span class="metric__lbl">Featured Repos</span>
+                    </div>
+                    <div class="metric">
+                        <span class="metric__val" data-count="6">6</span>
+                        <span class="metric__lbl">Core Technologies</span>
+                    </div>
+                    <div class="metric">
+                        <span class="metric__val" data-count="1" data-suffix="x">1x</span>
+                        <span class="metric__lbl">AI Capstone</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Interactive Terminal -->
+            <div class="hero__right">
+                <div class="terminal-card" id="terminal-card">
+                    <div class="terminal__bar">
+                        <div class="terminal__dots">
+                            <span class="dot dot--red"></span>
+                            <span class="dot dot--yellow"></span>
+                            <span class="dot dot--green"></span>
+                        </div>
+                        <span class="terminal__title">laiba-agent // interactive_v1.0</span>
+                        <span class="terminal__badge">ONLINE</span>
+                    </div>
+
+                    <div class="terminal__body" id="terminal-output" aria-live="polite">
+                        <div class="term-line term-line--muted">// Click a prompt below to query Laiba's profile agent</div>
+                        <div class="term-line term-line--accent">➜ System initialized. Ready for input.</div>
+                    </div>
+
+                    <div class="terminal__chips" id="terminal-chips">
+                        <button class="chip" data-prompt="about">Who is Laiba?</button>
+                        <button class="chip" data-prompt="stack">Core Stack</button>
+                        <button class="chip" data-prompt="capstone">5 Projects</button>
+                        <button class="chip" data-prompt="coal">COAL Project</button>
+                        <button class="chip" data-prompt="contact">Contact Info</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ABOUT & SKILLS -->
+        <section id="about" class="section">
+            <div class="section__header">
+                <span class="mono-tag">01 // PROFILE</span>
+                <h2>About &amp; Capabilities</h2>
+            </div>
+
+            <div class="bento" id="skills">
+                <div class="bento__card bento__photo reveal">
+                    <div class="photo-ring">
+                        <img src="profile.jpg" alt="Laiba Sabir" class="photo-img" onerror="this.style.display='none'; this.parentElement.classList.add('photo-fallback');">
+                        <div class="photo-fallback-text">LS</div>
+                    </div>
+                    <div class="photo-meta">
+                        <h3>Laiba Sabir</h3>
+                        <span class="mono-sub">B.S. Computer Science</span>
+                    </div>
+                </div>
+
+                <div class="bento__card bento__bio reveal">
+                    <span class="card-kicker">// MISSION</span>
+                    <h3>Turning curiosity into working AI &amp; low-level software.</h3>
+                    <p>
+                        I'm a Computer Science student who loves <span class="hl">AI agents</span>,
+                        <span class="hl">machine learning</span>, and
+                        <span class="hl">computer organization / assembly</span>. I build real projects —
+                        from voice/text policy agents to low-level timing games.
+                    </p>
+                    <div class="pill-row">
+                        <span class="pill">Python</span>
+                        <span class="pill">Java</span>
+                        <span class="pill">C++</span>
+                        <span class="pill">AI Agents</span>
+                        <span class="pill">Machine Learning</span>
+                        <span class="pill">Assembly (COAL)</span>
+                    </div>
+                </div>
+
+                <div class="bento__card bento__skills reveal">
+                    <span class="card-kicker">// PROFICIENCY SPECTRUM</span>
+                    <div class="skill-list">
+                        <div class="skill-item" style="--lvl: 88%">
+                            <div class="skill-top"><span>Python &amp; AI Tooling</span><span>88%</span></div>
+                            <div class="skill-bar"><div class="skill-fill"></div></div>
+                        </div>
+                        <div class="skill-item" style="--lvl: 80%">
+                            <div class="skill-top"><span>Java (OOP / Desktop)</span><span>80%</span></div>
+                            <div class="skill-bar"><div class="skill-fill"></div></div>
+                        </div>
+                        <div class="skill-item" style="--lvl: 72%">
+                            <div class="skill-top"><span>C++ &amp; Data Structures</span><span>72%</span></div>
+                            <div class="skill-bar"><div class="skill-fill"></div></div>
+                        </div>
+                        <div class="skill-item" style="--lvl: 76%">
+                            <div class="skill-top"><span>Machine Learning Fundamentals</span><span>76%</span></div>
+                            <div class="skill-bar"><div class="skill-fill"></div></div>
+                        </div>
+                        <div class="skill-item" style="--lvl: 78%">
+                            <div class="skill-top"><span>Assembly &amp; Computer Organization (COAL)</span><span>78%</span></div>
+                            <div class="skill-bar"><div class="skill-fill"></div></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROJECTS -->
+        <section id="projects" class="section">
+            <div class="section__header">
+                <span class="mono-tag">02 // WORK</span>
+                <h2>Selected Projects</h2>
+            </div>
+
+            <div class="filter-bar" role="tablist" aria-label="Project categories">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="ai">AI / Agents</button>
+                <button class="filter-btn" data-filter="java">Java</button>
+                <button class="filter-btn" data-filter="python">Python</button>
+                <button class="filter-btn" data-filter="coal">Assembly / COAL</button>
+            </div>
+
+            <div class="projects-grid" id="projects-grid">
+
+                <!-- 01 Policy Support Agent -->
+                <article class="project-card reveal" data-tags="ai python">
+                    <div class="project-visual visual--ai">
+                        <div class="visual-waves"><span></span><span></span><span></span><span></span><span></span></div>
+                        <span class="project-number">01</span>
+                        <span class="project-badge">CAPSTONE · AI AGENT</span>
+                    </div>
+                    <div class="project-body">
+                        <h3>Policy Support Agent</h3>
+                        <p>An AI assistant that answers employee policy questions by text or voice, combining retrieval and conversational design.</p>
+                        <div class="project-tags">
+                            <span>AI Agents</span><span>Python</span><span>Voice / NLP</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 02 Mobile Technician System -->
+                <article class="project-card reveal" data-tags="java">
+                    <div class="project-visual visual--java">
+                        <div class="visual-grid"></div>
+                        <span class="project-number">02</span>
+                        <span class="project-badge">JAVA DESKTOP</span>
+                    </div>
+                    <div class="project-body">
+                        <h3>Mobile Technician System</h3>
+                        <p>A Java desktop application built to organize technician records, assignments, and service history cleanly.</p>
+                        <div class="project-tags">
+                            <span>Java</span><span>OOP</span><span>Desktop UI</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 03 Splitwise Expense Minimizer -->
+                <article class="project-card reveal" data-tags="python">
+                    <div class="project-visual visual--algo">
+                        <div class="visual-nodes">
+                            <span class="node n1"></span><span class="node n2"></span><span class="node n3"></span>
+                            <span class="node n4"></span><span class="node n5"></span>
+                        </div>
+                        <span class="project-number">03</span>
+                        <span class="project-badge">PYTHON ALGORITHM</span>
+                    </div>
+                    <div class="project-body">
+                        <h3>Splitwise Expense Minimizer</h3>
+                        <p>A Python tool using graph/flow logic to minimize the total number of transactions needed to settle shared group expenses.</p>
+                        <div class="project-tags">
+                            <span>Python</span><span>Algorithms</span><span>Optimization</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 04 Smart Racer AI -->
+                <article class="project-card reveal" data-tags="ai python">
+                    <div class="project-visual visual--racer">
+                        <div class="visual-lanes"><span></span><span></span><span></span></div>
+                        <span class="project-number">04</span>
+                        <span class="project-badge">AI · PYTHON</span>
+                    </div>
+                    <div class="project-body">
+                        <h3>Smart Racer AI</h3>
+                        <p>A Python autonomous racing project where an AI agent learns track navigation and control decisions.</p>
+                        <div class="project-tags">
+                            <span>Python</span><span>AI</span><span>Autonomous Control</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 05 Reaction Time Game (COAL / Assembly) -->
+                <article class="project-card reveal" data-tags="coal">
+                    <div class="project-visual visual--coal">
+                        <div class="coal-registers" aria-hidden="true">
+                            <span>AX:00FF</span>
+                            <span>BX:1A04</span>
+                            <span>CLK:--</span>
+                        </div>
+                        <span class="project-number">05</span>
+                        <span class="project-badge">COAL · ASSEMBLY</span>
+                    </div>
+                    <div class="project-body">
+                        <h3>Reaction Time Game</h3>
+                        <p>A Computer Organization &amp; Assembly Language (COAL) project measuring human reaction speed using low-level timing loops, registers, and hardware delay control.</p>
+                        <div class="project-tags">
+                            <span>Assembly</span>
+                            <span>Computer Organization</span>
+                            <span>Low-Level Timing</span>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+
+            <!-- Single GitHub button at the end of projects -->
+            <div class="projects-footer">
+                <a href="https://github.com/LaibaSabir1" target="_blank" rel="noopener" class="btn btn--outline">
+                    View all repositories on GitHub ↗
+                </a>
+            </div>
+        </section>
+
+        <!-- FOCUS -->
+        <section id="focus" class="section">
+            <div class="section__header">
+                <span class="mono-tag">03 // DIRECTION</span>
+                <h2>Current Focus</h2>
+            </div>
+
+            <div class="focus-grid">
+                <div class="focus-card reveal">
+                    <span class="focus-index">A1</span>
+                    <h3>AI Agents &amp; Tool Use</h3>
+                    <p>Exploring autonomous workflows, RAG pipelines, and evaluating agent reliability.</p>
+                </div>
+                <div class="focus-card reveal">
+                    <span class="focus-index">A2</span>
+                    <h3>Machine Learning</h3>
+                    <p>Strengthening model training, evaluation metrics, and practical data preprocessing.</p>
+                </div>
+                <div class="focus-card reveal">
+                    <span class="focus-index">A3</span>
+                    <h3>Computer Organization &amp; Assembly</h3>
+                    <p>Understanding registers, interrupts, and hardware-level timing through COAL projects.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT -->
+        <section id="contact" class="section section--contact">
+            <div class="contact-box reveal">
+                <span class="mono-tag">04 // GET IN TOUCH</span>
+                <h2>Let's build or collaborate.</h2>
+                <p>Open to AI/ML discussions, student collaborations, and internship opportunities.</p>
+                <div class="contact-actions">
+                    <a href="https://www.linkedin.com/in/laiba-sabir-6b23a3306" target="_blank" rel="noopener" class="btn btn--primary">LinkedIn ↗</a>
+                    <a href="https://github.com/LaibaSabir1" target="_blank" rel="noopener" class="btn btn--outline">GitHub ↗</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>© <span id="year">2026</span> Laiba Sabir · Designed &amp; engineered for clarity.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
